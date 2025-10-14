@@ -9,6 +9,7 @@ function App() {
 
   return (
     <div>
+      <p> welcome to react redux</p>
       <h1>hello, redux!</h1>
       <UserInfo />
       <Button />
